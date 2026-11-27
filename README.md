@@ -1,4 +1,4 @@
-# trusteed-xyz
+# Trusteed
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-trusteed-xyz is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://trusteed.xyz/
+Trusteed provides merchants with tools to control and record delegated operations in online commerce. It offers free store audits, rule‑based purchase approvals, and signed TrustReceipts that can be verified against public keys. The service integrates with platforms such as Shopify, WooCommerce, PrestaShop and Magento, and does not act as a payment processor or merchant of record.
+
+**Areas:** Agentic Commerce · Store Audit · Purchase Control · E‑commerce Integration
+
+## Trusteed on APIs.io
+
+Everything profiled for Trusteed is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trusteed-xyz/](https://apis.io/providers/trusteed-xyz/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Trusteed API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-api/) — Trusteed API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Trusteed Xyz Webhooks](https://apis.io/asyncapis/trusteed-xyz/trusteed-xyz-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1TrustReceiptsBySessionCheckoutsessionidResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-get-api-v1-trust-receipts-by-session-checkoutsessionid-response/)
+- [PostApiV1DemoCheckoutApprovalRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-demo-checkout-approval-request/)
+- [PostApiV1DemoCheckoutApprovalResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-demo-checkout-approval-response/)
+- [PostApiV1RulesEvaluateRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-rules-evaluate-request/)
+- [PostSlugMcpCheckoutRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-slug-mcp-checkout-request/)
+- [PostSlugMcpDiscoveryRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-slug-mcp-discovery-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Trusteed Xyz Context](https://apis.io/jsonld/trusteed-xyz/trusteed-xyz-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Trusteed API Rules](https://apis.io/rules/trusteed-xyz/trusteed-xyz-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Trusteed Authentication](https://apis.io/security/trusteed-xyz/trusteed-xyz-authentication/)
+- [Trusteed Domain Security](https://apis.io/security/trusteed-xyz/trusteed-xyz-domain-security/)
+- [Trusteed Vulnerability Disclosure](https://apis.io/security/trusteed-xyz/trusteed-xyz-vulnerability-disclosure/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Trusteed Rate Limits](https://apis.io/rate-limits/trusteed-xyz/trusteed-xyz-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://trusteed.xyz/)
+- [Getting started](https://trusteed.xyz/en/for-agents/quickstart)
+- [API reference](https://trusteed.xyz/en/developers)
+- [Pricing](https://trusteed.xyz/en/pricing)
+- [Changelog](https://github.com/Trusteedxyz/agentic-commerce-prestashop/releases/latest)
+- [Blog](https://trusteed.xyz/en/blog)
+- [Security](https://trusteed.xyz/en/security)
+- [Trust centre](https://trusteed.xyz/en/trust)
+- [Terms of service](https://trusteed.xyz/en/terms)
+- [Privacy policy](https://trusteed.xyz/en/privacy)
+- [GitHub](https://github.com/Trusteedxyz)
+
+## API Evangelist rating
+
+**Kin Score 59.5** — strong · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 61.4 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 42.6 |
+
+**Agent readiness 56.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | self |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trusteed-xyz/](https://apis.io/providers/trusteed-xyz/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Trusteed: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/trusteed-xyz/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
