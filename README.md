@@ -64,17 +64,42 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Trusteed provides merchants with tools to control and record delegated operations in online commerce. It offers free store audits, rule‑based purchase approvals, and signed TrustReceipts that can be verified against public keys. The service integrates with platforms such as Shopify, WooCommerce, PrestaShop and Magento, and does not act as a payment processor or merchant of record.
+Trusteed delivers a trust layer for agentic commerce, enabling merchants to control, audit, and record delegated operations across online stores. It offers free store audits, rule‑based purchase approvals, and signed TrustReceipts verifiable via public keys. Integrations include Shopify, WooCommerce, PrestaShop, and Magento, while the platform does not act as a payment processor or merchant of record, focusing solely on trust and compliance for AI‑driven shopping experiences.
 
-**Areas:** Agentic Commerce · Store Audit · Purchase Control · E‑commerce Integration
+**Areas:** Agentic Commerce · Store Audit · Purchase Control · E‑commerce Integration · AI‑assisted Shopping
 
 ## Trusteed on APIs.io
 
 Everything profiled for Trusteed is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/trusteed-xyz/](https://apis.io/providers/trusteed-xyz/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (26)
 
-- [Trusteed API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-api/) — Trusteed API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+- [Trusteed Ag Ui API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-ag-ui-api/) — The Ag Ui API from Trusteed, for ag ui.
+- [Trusteed Agent API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-agent-api/) — The Agent API from Trusteed, for agent.
+- [Trusteed Agent Keys API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-agent-keys-api/) — The Agent Keys API from Trusteed, for agent keys.
+- [Trusteed Ask API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-ask-api/) — The Ask API from Trusteed, for ask.
+- [Trusteed Audit API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-audit-api/) — Agent-readiness audit of a public site
+- [Trusteed Auth API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-auth-api/) — The Auth API from Trusteed, for auth.
+- [Trusteed Checkout API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-checkout-api/) — Cart, checkout, orders, refunds, and coupons
+- [Trusteed Demo API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-demo-api/) — The Demo API from Trusteed, for demo.
+- [Trusteed Discovery API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-discovery-api/) — Public store directory, listings and search
+- [Trusteed Docs API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-docs-api/) — The Docs API from Trusteed, for docs.
+- [Trusteed Health API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-health-api/) — The Health API from Trusteed, for health.
+- [Trusteed Keys API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-keys-api/) — Public signing keys and signed registries
+- [Trusteed Llms API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-llms-api/) — The Llms API from Trusteed, for llms.
+- [Trusteed MCP API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-mcp-api/) — The Mcp API from Trusteed, for mcp.
+- [Trusteed Merchant API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-merchant-api/) — Merchant profile, protocols, and policies
+- [Trusteed OAuth API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-oauth-api/) — The Oauth API from Trusteed, for oauth.
+- [Trusteed Products API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-products-api/) — Product search, details, comparison, and discovery
+- [Trusteed Receipts API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-receipts-api/) — Public verification of signed receipts
+- [Trusteed Rules API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-rules-api/) — The Rules API from Trusteed, for rules.
+- [Trusteed Sandbox API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-sandbox-api/) — The Sandbox API from Trusteed, for sandbox.
+- [Trusteed Stores API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-stores-api/) — The Stores API from Trusteed, for stores.
+- [Trusteed System API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-system-api/) — System health and status
+- [Trusteed Trust API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-trust-api/) — The Trust API from Trusteed, for trust.
+- [Trusteed UCP API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-ucp-api/) — UCP REST binding (2026-04-08)
+- [Trusteed Wallet API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-wallet-api/) — Onchain wallet provisioning for paying over the x402 rail
+- [Trusteed .well Known API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-well-known-api/) — The .well Known API from Trusteed, for .well known.
 
 ### Published properties
 
@@ -85,6 +110,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Trusteed Xyz Webhooks](https://apis.io/asyncapis/trusteed-xyz/trusteed-xyz-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Trusteed Agentic Access](https://apis.io/agentic-access/trusteed-xyz/trusteed-xyz-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -109,13 +140,20 @@ Spectral rulesets for the provider's contracts.
 
 - [Trusteed API Rules](https://apis.io/rules/trusteed-xyz/trusteed-xyz-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Trusteed Authentication](https://apis.io/security/trusteed-xyz/trusteed-xyz-authentication/)
 - [Trusteed Domain Security](https://apis.io/security/trusteed-xyz/trusteed-xyz-domain-security/)
+- [Trusteed Trust Center](https://apis.io/security/trusteed-xyz/trusteed-xyz-trust-center/)
 - [Trusteed Vulnerability Disclosure](https://apis.io/security/trusteed-xyz/trusteed-xyz-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Trusteed Plans Pricing](https://apis.io/plans/trusteed-xyz/trusteed-xyz-plans-pricing/)
 
 #### Rate limits (1)
 
@@ -134,6 +172,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://github.com/Trusteedxyz/agentic-commerce-prestashop/releases/latest)
 - [Blog](https://trusteed.xyz/en/blog)
 - [Security](https://trusteed.xyz/en/security)
+- [Compliance](https://trusteed.xyz/en/trust)
 - [Trust centre](https://trusteed.xyz/en/trust)
 - [Terms of service](https://trusteed.xyz/en/terms)
 - [Privacy policy](https://trusteed.xyz/en/privacy)
@@ -141,32 +180,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 59.5** — strong · rubric 0.30.0 · scored 2026-11-27
+**Kin Score 66.7** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 64.4 |
+| Discoverability | 85.7 |
+| Contract quality | 67.1 |
 | Contract governance | 79.1 |
 | Operational transparency | 61.4 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 42.6 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 64.3 |
 
-**Agent readiness 56.2** — agent-ready (gated down from agent-native)
+**Agent readiness 76.6** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | documented (partial credit) |
-| Error Semantics | — |
-| OpenAPI Examples | — |
-| Rate Limit Signal | documented (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
 | Event Surface Described | verified |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | signal |
 | Agent Card | conformant |
@@ -176,7 +215,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | self |
 | Pagination Ratio | na |
-| Operation Distinctiveness | — |
+| Operation Distinctiveness | mostly (partial credit) |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
