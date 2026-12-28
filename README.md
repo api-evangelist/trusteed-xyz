@@ -87,16 +87,16 @@ Everything profiled for Trusteed is published on APIs.io rather than in this rep
 - [Trusteed Health API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-health-api/) — The Health API from Trusteed, for health.
 - [Trusteed Keys API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-keys-api/) — Public signing keys and signed registries
 - [Trusteed Llms API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-llms-api/) — The Llms API from Trusteed, for llms.
-- [Trusteed MCP API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-mcp-api/) — The Mcp API from Trusteed, for mcp.
+- [Trusteed MCP API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-mcp-api/) — MCP endpoints (JSON-RPC 2.0 over Streamable HTTP). Tools are listed in /.well-known/mcp.json, not here.
 - [Trusteed Merchant API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-merchant-api/) — Merchant profile, protocols, and policies
 - [Trusteed OAuth API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-oauth-api/) — The Oauth API from Trusteed, for oauth.
 - [Trusteed Products API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-products-api/) — Product search, details, comparison, and discovery
 - [Trusteed Receipts API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-receipts-api/) — Public verification of signed receipts
 - [Trusteed Rules API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-rules-api/) — The Rules API from Trusteed, for rules.
-- [Trusteed Sandbox API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-sandbox-api/) — The Sandbox API from Trusteed, for sandbox.
+- [Trusteed Sandbox API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-sandbox-api/) — Temporary test credentials (no real money)
 - [Trusteed Stores API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-stores-api/) — The Stores API from Trusteed, for stores.
 - [Trusteed System API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-system-api/) — System health and status
-- [Trusteed Trust API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-trust-api/) — The Trust API from Trusteed, for trust.
+- [Trusteed Trust API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-trust-api/) — Public trust score, methodology and policy
 - [Trusteed UCP API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-ucp-api/) — UCP REST binding (2026-04-08)
 - [Trusteed Wallet API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-wallet-api/) — Onchain wallet provisioning for paying over the x402 rail
 - [Trusteed .well Known API](https://apis.io/apis/trusteed-xyz/trusteed-xyz-well-known-api/) — The .well Known API from Trusteed, for .well known.
@@ -117,16 +117,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Trusteed Agentic Access](https://apis.io/agentic-access/trusteed-xyz/trusteed-xyz-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (27)
 
 The data models the API reads and writes.
 
+- [ApiSuccess](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-api-success/)
+- [AuditCreateRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-audit-create-request/)
+- [CreateCartRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-create-cart-request/)
 - [GetApiV1TrustReceiptsBySessionCheckoutsessionidResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-get-api-v1-trust-receipts-by-session-checkoutsessionid-response/)
+- [GetWellKnownMerchantIndexJsonResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-get-well-known-merchant-index-json-response/)
+- [InitiateCheckoutRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-initiate-checkout-request/)
+- [JsonRpcResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-json-rpc-response/)
+- [NegotiateRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-negotiate-request/)
+- [PostApiV1AgentKeysRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-agent-keys-request/)
+- [PostApiV1AgentSearchRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-agent-search-request/)
+- [PostApiV1AgentSearchResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-agent-search-response/)
+- [PostApiV1AuthLoginRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-auth-login-request/)
 - [PostApiV1DemoCheckoutApprovalRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-demo-checkout-approval-request/)
 - [PostApiV1DemoCheckoutApprovalResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-demo-checkout-approval-response/)
 - [PostApiV1RulesEvaluateRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-api-v1-rules-evaluate-request/)
 - [PostSlugMcpCheckoutRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-slug-mcp-checkout-request/)
 - [PostSlugMcpDiscoveryRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-slug-mcp-discovery-request/)
+- [PostStoreslugAgUiConfirmRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-storeslug-ag-ui-confirm-request/)
+- [PostStoreslugAgUiRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-post-storeslug-ag-ui-request/)
+- [ProductDetailResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-product-detail-response/)
+- [ProposeRefundRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-propose-refund-request/)
+- [ProvisionWalletRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-provision-wallet-request/)
+- [SearchRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-search-request/)
+- [SearchResponse](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-search-response/)
+- [ShippingEstimateRequest](https://apis.io/schemas/trusteed-xyz/trusteed-xyz-shipping-estimate-request/)
+- …and 2 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -166,10 +186,11 @@ Published request limits.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://trusteed.xyz/)
+- [Documentation](https://trusteed.xyz/en/developers)
 - [Getting started](https://trusteed.xyz/en/for-agents/quickstart)
 - [API reference](https://trusteed.xyz/en/developers)
 - [Pricing](https://trusteed.xyz/en/pricing)
-- [Changelog](https://github.com/Trusteedxyz/agentic-commerce-prestashop/releases/latest)
+- [Changelog](https://trusteed.xyz/.well-known/changelog.json)
 - [Blog](https://trusteed.xyz/en/blog)
 - [Security](https://trusteed.xyz/en/security)
 - [Compliance](https://trusteed.xyz/en/trust)
@@ -177,35 +198,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Terms of service](https://trusteed.xyz/en/terms)
 - [Privacy policy](https://trusteed.xyz/en/privacy)
 - [GitHub](https://github.com/Trusteedxyz)
+- [Status](https://trusteed.xyz/en/status)
 
 ## API Evangelist rating
 
-**Kin Score 66.7** — exemplar · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 45.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 85.7 |
-| Contract quality | 67.1 |
-| Contract governance | 79.1 |
-| Operational transparency | 61.4 |
-| Developer ergonomics | 39.8 |
-| Access clarity | 64.3 |
+| Discoverability | 76.8 |
+| Contract quality | 34.2 |
+| Contract governance | 22.0 |
+| Operational transparency | 64.3 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 42.6 |
 
-**Agent readiness 76.6** — agent-native
+**Agent readiness 53.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
 | Auth Clarity | served (partial credit) |
-| Idempotency | verified |
-| Error Semantics | verified |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | verified |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | verified |
-| Agent Skills | unknown |
+| Agent Skills | — |
 | Well Known Catalog | yes |
 | Consent Identity | signal |
 | Agent Card | conformant |
@@ -215,7 +237,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | self |
 | Pagination Ratio | na |
-| Operation Distinctiveness | mostly (partial credit) |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
