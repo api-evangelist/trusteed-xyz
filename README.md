@@ -111,6 +111,12 @@ Event-driven and webhook contracts.
 
 - [Trusteed Xyz Webhooks](https://apis.io/asyncapis/trusteed-xyz/trusteed-xyz-webhooks/)
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [Trusteed MCP servers](https://apis.io/servers/trusteed-xyz/trusteed-mcp-servers/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -202,32 +208,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.4** — developing · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 65.1** — strong · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 34.2 |
+| Discoverability | 93.3 |
+| Contract quality | 54.0 |
 | Contract governance | 22.0 |
-| Operational transparency | 64.3 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 42.6 |
+| Operational transparency | 85.7 |
+| Developer ergonomics | 64.5 |
+| Access clarity | 66.0 |
 
-**Agent readiness 53.7** — agent-ready (gated down from agent-native)
+**Agent readiness 84.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
-| Reversibility Documented | — |
-| MCP Server | — |
+| Agentic Access | yes |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | documented (partial credit) |
-| Error Semantics | — |
-| OpenAPI Examples | — |
-| Rate Limit Signal | documented (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
 | Event Surface Described | verified |
-| Agent Skills | — |
+| Agent Skills | platform (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | signal |
 | Agent Card | conformant |
@@ -237,14 +243,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | self |
 | Pagination Ratio | na |
-| Operation Distinctiveness | — |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
+| Onboarding Descriptor | yes |
 | Dns Aid Index | na |
 | Markdown Negotiation | yes |
 | Unattended Agent Grants | served (partial credit) |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | listed |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
 
-**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 35.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/trusteed-xyz/](https://apis.io/providers/trusteed-xyz/).
 
